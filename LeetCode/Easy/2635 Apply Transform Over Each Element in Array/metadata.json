@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * @param {number[]} arr\n * @param {Function} fn\n * @return {number[]}\n */\nvar map = function(arr, fn) {\n    for(let i=0;i<arr.length;i++){\n        arr[i]=fn(arr[i],i);\n    }\n    return arr\n};\n",
+  "difficulty": "Easy",
+  "language": "javascript",
+  "platform": "LeetCode",
+  "problemName": "Apply Transform Over Each Element in Array",
+  "problemNumber": "2635",
+  "submissionDate": "2026-08-02T16:30:04.362Z",
+  "submissionUrl": "https://leetcode.com/problems/apply-transform-over-each-element-in-array/submissions/2091614020/?envType=study-plan-v2&envId=30-days-of-javascript"
+}
