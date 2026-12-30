@@ -1,0 +1,10 @@
+{
+  "code": "\nclass Solution {\npublic:\n    vector<int> decompressRLElist(vector<int>& nums) {\n        vector<int> result;\n        \n        for (int i = 0; i < nums.size(); i += 2) {\n            int frequency = nums[i];\n            int value = nums[i + 1];\n            result.insert(result.end(), frequency, value);\n        }\n        return result;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Decompress Run-Length Encoded List",
+  "problemNumber": "1313",
+  "submissionDate": "2026-09-01T18:52:53.067Z",
+  "submissionUrl": "https://leetcode.com/problems/decompress-run-length-encoded-list/submissions/"
+}
