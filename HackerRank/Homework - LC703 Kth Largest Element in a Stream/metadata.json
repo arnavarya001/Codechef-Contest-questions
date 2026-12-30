@@ -1,0 +1,9 @@
+{
+  "code": "\n#include <cmath>\n#include <cstdio>\n#include <vector>\n#include <iostream>\n#include <algorithm>\n#include <queue>\nusing namespace std;\n\nint main() {\n    int k, n, x;\n    cin >> k >> n;\n\n    vector<int> a(n);\n    for(int i = 0; i < n; i++) cin >> a[i];\n\n    int q;\n    cin >> q;\n\n    while(q--) {\n        string op;\n        cin >> op >> x;\n        a.push_back(x);\n\n        if(a.size() < k) {\n            cout << \"-\" << endl;\n        } else {\n            sort(a.begin(), a.end(), greater<int>());\n            cout << a[k-1] << endl;\n        }\n    }\n\n    return 0;\n}\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Homework: LC703 Kth Largest Element in a Stream",
+  "submissionDate": "2026-10-10T05:51:05.081Z",
+  "submissionUrl": "https://www.hackerrank.com/contests/dsa-301-homework-hi-tech/challenges/homework-lc703-kth-largest-element-in-a-stream/problem?isFullScreen=true"
+}

@@ -1,0 +1,34 @@
+
+#include <cmath>
+#include <cstdio>
+#include <vector>
+#include <iostream>
+#include <algorithm>
+#include <queue>
+using namespace std;
+
+int main() {
+    int k, n, x;
+    cin >> k >> n;
+
+    vector<int> a(n);
+    for(int i = 0; i < n; i++) cin >> a[i];
+
+    int q;
+    cin >> q;
+
+    while(q--) {
+        string op;
+        cin >> op >> x;
+        a.push_back(x);
+
+        if(a.size() < k) {
+            cout << "-" << endl;
+        } else {
+            sort(a.begin(), a.end(), greater<int>());
+            cout << a[k-1] << endl;
+        }
+    }
+
+    return 0;
+}
