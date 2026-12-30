@@ -1,0 +1,9 @@
+{
+  "code": "#include <cmath>\n#include <cstdio>\n#include <vector>\n#include <iostream>\n#include <algorithm>\nusing namespace std;\n\n\nint main() {\n    /* Enter your code here. Read input from STDIN. Print output to STDOUT */   \n    int a,b;\n    cin>>a>>b;\n    cout<<a+b<<endl;\n    return 0;\n}\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Classwork: Sum of Two Integers",
+  "submissionDate": "2026-09-09T08:25:37.188Z",
+  "submissionUrl": "https://www.hackerrank.com/contests/dsa-301-classwork-hi-tech/challenges/classwork-sum-of-two-integers/problem?isFullScreen=true"
+}
