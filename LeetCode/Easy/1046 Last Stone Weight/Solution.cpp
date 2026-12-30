@@ -14,7 +14,7 @@
 // };
 
 
-//priority queu
+//priority queue
 class Solution {
 public:
     int lastStoneWeight(vector<int>& a) {
