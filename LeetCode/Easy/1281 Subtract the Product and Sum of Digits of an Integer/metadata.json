@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int subtractProductAndSum(int n) {\n        int product = 1;\n        int sum = 0;\n        while( n!= 0){\n             int rem = n%10;\n             product = product * rem;\n             sum = sum + rem;\n              n = n/10;\n        }\n        int ans = product - sum;\n        return ans;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Subtract the Product and Sum of Digits of an Integer",
+  "problemNumber": "1281",
+  "submissionDate": "2026-08-29T16:37:28.758Z",
+  "submissionUrl": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/submissions/"
+}
