@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    void reverseString(vector<char>& s) {\n        int st = 0, end = s.size()-1;\n\n        while(st < end){\n            swap(s[st++],s[end--]);\n        }\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Reverse String",
+  "problemNumber": "344",
+  "submissionDate": "2026-09-01T18:52:28.071Z",
+  "submissionUrl": "https://leetcode.com/problems/reverse-string/submissions/"
+}
