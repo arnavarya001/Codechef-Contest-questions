@@ -1,0 +1,9 @@
+{
+  "code": "#include <cmath>\n#include <cstdio>\n#include <vector>\n#include <iostream>\n#include <algorithm>\nusing namespace std;\n\n\nint main(){\n    int n;\n    cin>>n;\n\n    vector<int>a(n);\n    for(int i=0;i<n;i++){\n        cin>>a[i];\n    }\n    sort(a.begin(),a.end(),greater<int>());\n    for(int i=0;i<n;i++){\n        cout<<a[i]<<\" \";\n    }\n    return 0;\n}",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Classwork: Sort in Descending Order",
+  "submissionDate": "2026-09-09T17:31:28.548Z",
+  "submissionUrl": "https://www.hackerrank.com/contests/dsa-301-classwork-hi-tech/challenges/classwork-sort-in-descending-order/problem?isFullScreen=true"
+}
