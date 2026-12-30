@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * @param {number[]} arr\n * @param {Function} fn\n * @return {number[]}\n */\nvar filter = function(arr, fn) {\n    let fil=[]\n    for(let i=0;i<arr.length;i++){\n        if(fn(arr[i],i)){\n            fil.push(arr[i]);\n        }\n    }\n    return fil\n};\n",
+  "difficulty": "Easy",
+  "language": "javascript",
+  "platform": "LeetCode",
+  "problemName": "Filter Elements from Array",
+  "problemNumber": "2634",
+  "submissionDate": "2026-08-02T16:32:24.711Z",
+  "submissionUrl": "https://leetcode.com/problems/filter-elements-from-array/submissions/2091616935/?envType=study-plan-v2&envId=30-days-of-javascript"
+}
