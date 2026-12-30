@@ -1,15 +1,3 @@
-/**
- * @param {Function} fn
- * @return {Function}
- */
-function memoize(fn) {
-    let cache = {};
-
-    return function (...args) {
-        let key = JSON.stringify(args);
-
-        if (key in cache) {
-            console.log("Returning from cache");
             return cache[key];
         }
 
@@ -22,3 +10,15 @@ function memoize(fn) {
 }
 
 /** 
+            console.log("Returning from cache");
+        if (key in cache) {
+
+    return function (...args) {
+        let key = JSON.stringify(args);
+    let cache = {};
+
+function memoize(fn) {
+ * @return {Function}
+ */
+ * @param {Function} fn
+/**

@@ -1,10 +1,10 @@
 {
-  "code": "/**\n * @param {Function} fn\n * @return {Function}\n */\nfunction memoize(fn) {\n    let cache = {};\n\n    return function (...args) {\n        let key = JSON.stringify(args);\n\n        if (key in cache) {\n            console.log(\"Returning from cache\");\n            return cache[key];\n        }\n\n        console.log(\"Calculating...\");\n        let ans = fn(...args);\n        cache[key] = ans;\n\n        return ans;\n    };\n}\n\n/** \n",
+  "code": "            return cache[key];\n        }\n\n        console.log(\"Calculating...\");\n        let ans = fn(...args);\n        cache[key] = ans;\n\n        return ans;\n    };\n}\n\n/** \n            console.log(\"Returning from cache\");\n        if (key in cache) {\n\n    return function (...args) {\n        let key = JSON.stringify(args);\n    let cache = {};\n\nfunction memoize(fn) {\n * @return {Function}\n */\n * @param {Function} fn\n/**\n",
   "difficulty": "Medium",
   "language": "javascript",
   "platform": "LeetCode",
   "problemName": "Memoize",
   "problemNumber": "2623",
-  "submissionDate": "2026-08-02T16:36:57.631Z",
-  "submissionUrl": "https://leetcode.com/problems/memoize/description/?envType=study-plan-v2&envId=30-days-of-javascript"
+  "submissionDate": "2026-08-02T16:37:20.538Z",
+  "submissionUrl": "https://leetcode.com/problems/memoize/solutions/7297856/easy-javascript-solution-using-object-by-rgnh/?envType=study-plan-v2&envId=30-days-of-javascript"
 }
