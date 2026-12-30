@@ -1,0 +1,9 @@
+{
+  "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nauto add = [](auto a, auto b) { \n  //write your code here\n  vector<int> add;\n    return a+b;\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int a, b; cin >> a >> b;\n    cout << add(a, b) << \"\\n\";\n    return 0;\n}",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Generic Lambda Add",
+  "submissionDate": "2026-08-31T09:01:21.720Z",
+  "submissionUrl": "https://www.hackerrank.com/contests/dsa-bi-weekly-test-1/challenges/generic-lambda-add/problem?isFullScreen=true"
+}

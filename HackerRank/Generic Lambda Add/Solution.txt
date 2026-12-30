@@ -1,0 +1,16 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+auto add = [](auto a, auto b) { 
+  //write your code here
+  vector<int> add;
+    return a+b;
+};
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int a, b; cin >> a >> b;
+    cout << add(a, b) << "\n";
+    return 0;
+}
