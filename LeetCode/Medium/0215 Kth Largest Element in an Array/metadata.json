@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int findKthLargest(vector<int>& nums, int k) {\n        priority_queue<int, vector<int>, greater<int>> pq;\n        int n = nums.size();\n        for (int i = 0; i < n; i++) {\n            pq.push(nums[i]);\n            if (pq.size() > k) {\n                pq.pop();\n            }\n        }\n        return pq.top();\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Kth Largest Element in an Array",
+  "problemNumber": "215",
+  "submissionDate": "2026-09-10T10:24:26.590Z",
+  "submissionUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+}
