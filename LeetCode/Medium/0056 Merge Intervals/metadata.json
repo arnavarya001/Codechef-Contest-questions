@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    vector<vector<int>> merge(vector<vector<int>>& a) {\n        sort(a.begin(),a.end());\n        vector<vector<int>> ans;\n\n        for(auto & x : a){\n            if(ans.empty() || x[0] > ans.back()[1])\n            ans.push_back(x);\n            else{\n            ans.back()[1] = max(ans.back()[1],x[1]);\n        }\n\n        }\n        return ans;\n    }\n    \n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Merge Intervals",
+  "problemNumber": "56",
+  "submissionDate": "2026-09-16T08:53:04.407Z",
+  "submissionUrl": "https://leetcode.com/problems/merge-intervals/"
+}
