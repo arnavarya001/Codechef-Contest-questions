@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<vector<int>> levelOrderBottom(TreeNode* root) {\n        vector<vector<int>> ans;\n        if(root==NULL)  return ans;\n        queue<TreeNode *>q;\n        q.push(root);\n        while(q.size()!=0)\n        {\n            vector<int> level;\n            int size=q.size();\n            for(int i=0;i<size;i++)\n            {\n                TreeNode* node=q.front();\n                q.pop();\n                level.push_back(node->val);\n                if(node->left)   q.push(node->left);\n                if(node->right) q.push(node->right);\n            }\n            ans.push_back(level);\n        }\n        reverse(ans.begin(),ans.end());\n        return ans;\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Binary Tree Level Order Traversal II",
+  "problemNumber": "107",
+  "submissionDate": "2026-09-11T08:48:14.999Z",
+  "submissionUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal-ii/submissions/2138363577/"
+}
