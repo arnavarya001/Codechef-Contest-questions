@@ -1,0 +1,10 @@
+{
+  "code": " * @return {Function}\n */\nvar compose = function(functions) {\n    \n    return function(x) {\n        return functions.reduceRight((val, f) => f(val), x)\n    }\n};\n\n/**\n * const fn = compose([x => x + 1, x => 2 * x])\n * fn(4) // 9\n/**\n * @param {Function[]} functions\n\n */\n",
+  "difficulty": "Easy",
+  "language": "javascript",
+  "platform": "LeetCode",
+  "problemName": "Function Composition",
+  "problemNumber": "2629",
+  "submissionDate": "2026-08-02T16:35:29.040Z",
+  "submissionUrl": "https://leetcode.com/problems/function-composition/submissions/2091620999/?envType=study-plan-v2&envId=30-days-of-javascript"
+}
