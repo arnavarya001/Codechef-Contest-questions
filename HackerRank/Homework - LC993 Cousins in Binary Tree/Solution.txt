@@ -1,0 +1,78 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+struct TreeNode {
+    int val;
+    TreeNode *left, *right;
+    TreeNode(int v) : val(v), left(nullptr), right(nullptr) {}
+};
+
+/*
+ * Return true if nodes with values x and y have same depth but different parents.
+ */
+
+bool isCousins(TreeNode* root, int x, int y) {
+    if (!root) return false;
+
+    queue<TreeNode*> q;
+    q.push(root);
+
+    while (!q.empty()) {
+        int n = q.size();
+        bool a = false, b = false;
+
+        for (int i = 0; i < n; i++) {
+            TreeNode* cur = q.front();
+            q.pop();
+
+            if (cur->val == x) a = true;
+            if (cur->val == y) b = true;
+
+            if (cur->left && cur->right) {
+                if ((cur->left->val == x && cur->right->val == y) ||
+                    (cur->left->val == y && cur->right->val == x))
+                    return false;
+            }
+
+            if (cur->left) q.push(cur->left);
+            if (cur->right) q.push(cur->right);
+        }
+
+        if (a || b) return a && b;
+    }
+
+    return false;
+}
+
+static TreeNode* buildTree(const string& line) {
+    stringstream ss(line);
+    vector<string> t; string x;
+    while (ss >> x) t.push_back(x);
+    if (t.empty() || t[0] == "null") return nullptr;
+    TreeNode* root = new TreeNode(stoi(t[0]));
+    queue<TreeNode*> q; q.push(root);
+    size_t i = 1;
+    while (!q.empty() && i < t.size()) {
+        TreeNode* cur = q.front(); q.pop();
+        if (i < t.size()) {
+            if (t[i] != "null") { cur->left = new TreeNode(stoi(t[i])); q.push(cur->left); }
+            ++i;
+        }
+        if (i < t.size()) {
+            if (t[i] != "null") { cur->right = new TreeNode(stoi(t[i])); q.push(cur->right); }
+            ++i;
+        }
+    }
+    return root;
+}
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    string line;
+    getline(cin, line);
+    int x, y; cin >> x >> y;
+    TreeNode* root = buildTree(line);
+    cout << (isCousins(root, x, y) ? "true" : "false") << "\n";
+    return 0;
+}
