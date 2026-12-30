@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * @param {...(null|boolean|number|string|Array|Object)} args\n * @return {number}\n */\nvar argumentsLength = function(...args) {\n        return args.length;\n};\n\n/**\n * argumentsLength(1, 2, 3); // 3\n\n */\n",
+  "difficulty": "Easy",
+  "language": "javascript",
+  "platform": "LeetCode",
+  "problemName": "Return Length of Arguments Passed",
+  "problemNumber": "2703",
+  "submissionDate": "2026-08-02T16:36:11.940Z",
+  "submissionUrl": "https://leetcode.com/problems/return-length-of-arguments-passed/submissions/2091621906/?envType=study-plan-v2&envId=30-days-of-javascript"
+}
