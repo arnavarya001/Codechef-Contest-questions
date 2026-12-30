@@ -23,5 +23,5 @@ int high = n-1;
 
 while(low<= high){
     int mid = (low+high)/2;
-    if(nums[mid == target])
+    if(nums[mid == target)
 }
