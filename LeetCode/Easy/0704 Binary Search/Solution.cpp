@@ -17,4 +17,5 @@ public:
     }
 };
 
-int n = nums.size
+int n = nums.size();
+int loq
