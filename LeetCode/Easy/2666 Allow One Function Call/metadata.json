@@ -1,0 +1,10 @@
+{
+  "code": " * @param {Function} fn\n * @return {Function}\n */\nvar once = function(fn) {\n    let called = false;\n    return function(...args){\n        \n    }\n};\n\n/**\n * let fn = (a,b,c) => (a + b + c)\n * let onceFn = once(fn)\n *\n        if(!called){\n            called = true;\n            return fn(...args);\n        }\n * onceFn(1,2,3); // 6\n * onceFn(2,3,6); // returns undefined without calling fn\n */\n\n",
+  "difficulty": "Easy",
+  "language": "javascript",
+  "platform": "LeetCode",
+  "problemName": "Allow One Function Call",
+  "problemNumber": "2666",
+  "submissionDate": "2026-08-02T16:36:52.414Z",
+  "submissionUrl": "https://leetcode.com/problems/allow-one-function-call/submissions/2091622856/?envType=study-plan-v2&envId=30-days-of-javascript"
+}
