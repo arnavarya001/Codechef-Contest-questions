@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * @return {Function}\n */\nvar createHelloWorld = function() {\n    \n    return function(...args) {\n        return \"Hello World\";\n    }\n};\n\n/**\n * const f = createHelloWorld();\n * f(); // \"Hello World\"\n */",
+  "difficulty": "Easy",
+  "language": "javascript",
+  "platform": "LeetCode",
+  "problemName": "Create Hello World Function",
+  "problemNumber": "2667",
+  "submissionDate": "2026-08-02T16:16:30.686Z",
+  "submissionUrl": "https://leetcode.com/problems/create-hello-world-function/description/?envType=study-plan-v2&envId=30-days-of-javascript"
+}
