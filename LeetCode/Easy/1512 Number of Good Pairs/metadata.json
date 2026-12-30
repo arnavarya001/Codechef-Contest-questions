@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int numIdenticalPairs(vector<int>& nums) { \n        int n =nums.size();\n        int countPairs = 0;\n        for(int i=0;i<n;i++){\n            for(int j=i+1;j<n;j++){ \n                if(nums[i]== nums[j]){\n                    countPairs++;\n                }\n            }\n        }\n        return countPairs;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Number of Good Pairs",
+  "problemNumber": "1512",
+  "submissionDate": "2026-10-10T06:22:30.522Z",
+  "submissionUrl": "https://leetcode.com/problems/number-of-good-pairs/submissions/2167886517/"
+}
