@@ -17,4 +17,4 @@ public:
     }
 };
 
-int
+int n = nums.size
