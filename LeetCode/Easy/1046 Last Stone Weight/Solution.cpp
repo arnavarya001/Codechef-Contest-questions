@@ -13,6 +13,8 @@
 //     }
 // };
 
+
+//priori
 class Solution {
 public:
     int lastStoneWeight(vector<int>& a) {
