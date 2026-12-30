@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int maxArea(vector<int>& height) { \n        int maxWater = 0 ; \n        \n        int lp = 0 , rp = height.size()-1 ;\n        while(lp<rp){\n            int w = rp - lp;\n            int ht = min(height[lp],height[rp]);\n            int currWater = w * ht;\n            maxWater = max(currWater,maxWater);\n\n            if(height[lp]<height[rp]){\n                lp++;\n            }\n            else{\n                rp--;\n            }\n        }\n        return maxWater;\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Container With Most Water",
+  "problemNumber": "11",
+  "submissionDate": "2026-08-29T16:38:11.116Z",
+  "submissionUrl": "https://leetcode.com/problems/container-with-most-water/submissions/2124124995/"
+}
