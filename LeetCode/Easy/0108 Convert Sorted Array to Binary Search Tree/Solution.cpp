@@ -21,6 +21,6 @@ public:
     }
 
     TreeNode* sortedArrayToBST(vector<int>& nums) {
-        return build(nums,0,(int)nums.size()-1);
+        return build(nums,0,nums.size()-1);
     }
 };
