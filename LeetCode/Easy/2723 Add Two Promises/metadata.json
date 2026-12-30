@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * @param {Promise} promise1\n * @param {Promise} promise2\n * @return {Promise}\n */\nvar addTwoPromises = async function(promise1, promise2) {\n    const [return1, return2] = await Promise.all([promise1, promise2])\n};\n\n/**\n * addTwoPromises(Promise.resolve(2), Promise.resolve(2))\n    \n    return return1 + return2;\n *   .then(console.log); // 4\n */\n",
+  "difficulty": "Easy",
+  "language": "javascript",
+  "platform": "LeetCode",
+  "problemName": "Add Two Promises",
+  "problemNumber": "2723",
+  "submissionDate": "2026-08-02T16:38:20.170Z",
+  "submissionUrl": "https://leetcode.com/problems/add-two-promises/submissions/2091624640/?envType=study-plan-v2&envId=30-days-of-javascript"
+}
