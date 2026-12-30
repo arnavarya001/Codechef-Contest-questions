@@ -21,4 +21,6 @@ int n = nums.size();
 int low =0;
 int high = n-1;
 
-while(low<= high)
+while(low<= high){
+    int m
+}
