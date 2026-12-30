@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int height(TreeNode* root){\n        if(root==NULL)return -1;\n        return 1+ max(height(root->left),height(root->right));\n    }\n    int diameterOfBinaryTree(TreeNode* root) {\n        if(root == NULL)return -1;\n        int l = diameterOfBinaryTree(root->left);\n        int r = diameterOfBinaryTree(root->right);\\\n        int d = height(root->left)+height(root->right)+2;\n        return max({l,r,d});\n\n;    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Diameter of Binary Tree",
+  "problemNumber": "543",
+  "submissionDate": "2026-09-15T08:55:10.656Z",
+  "submissionUrl": "https://leetcode.com/problems/diameter-of-binary-tree/submissions/2142407391/"
+}
