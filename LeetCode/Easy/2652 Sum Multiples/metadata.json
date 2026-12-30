@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int sumOfMultiples(int n) {\n        int sum = 0;\n        for(int i=1;i<=n;i++){\n            if(i%3==0 || i%5==0 || i%7==0){\n                sum+= i;\n            }\n        }\n        return sum;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Sum Multiples",
+  "problemNumber": "2652",
+  "submissionDate": "2026-09-01T18:51:35.616Z",
+  "submissionUrl": "https://leetcode.com/problems/sum-multiples/submissions/2127661628/"
+}
