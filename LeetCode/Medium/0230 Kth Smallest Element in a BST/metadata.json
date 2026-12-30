@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    void inorderdfs(TreeNode* root,vector<int> &order){\n        if(root== nullptr)return;\n        inorderdfs(root->left,order);\n        order.push_back(root->val);\n        inorderdfs(root->right,order);\n    }\n    int kthSmallest(TreeNode* root, int k){\n        vector<int> order;\n        inorderdfs(root,order);\n        int cnt=0;\n        for(auto x: order){\n            cnt++;\n            if(cnt == k)return x;\n\n        }\n            return -1;\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Kth Smallest Element in a BST",
+  "problemNumber": "230",
+  "submissionDate": "2026-10-07T10:42:07.546Z",
+  "submissionUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+}
