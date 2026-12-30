@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\n    vector<int> ans;\nprivate:\n    void postordertraversal(TreeNode* root){\n        if(root == NULL){\n            return;\n        }\n        postordertraversal(root->left);\n        postordertraversal(root->right);\n        ans.push_back(root->val);\n     }\npublic:\n   \n    vector<int> postorderTraversal(TreeNode* root) {\n        postordertraversal(root);\n        return ans;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Binary Tree Postorder Traversal",
+  "problemNumber": "145",
+  "submissionDate": "2026-08-26T08:54:33.033Z",
+  "submissionUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/"
+}
