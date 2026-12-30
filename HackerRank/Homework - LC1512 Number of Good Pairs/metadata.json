@@ -1,9 +1,9 @@
 {
-  "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n,count=0;\n    cin>>n;\n    vector<int>a(n);\n    for(int i=0;i<n;i++){\n        cin>>a[i];\n    }\n    for(int i=0;i<n;i++){\n        for(int j=i+1;j<n;j++){\n            if(a[i]==a[j]) count++;\n        }\n    }\n    cout<<count;\n    return 0;\n}",
+  "code": "#include<bits/stdc++.h>\nusing namespace std;\nint main(){\n    int n,count=0;\n    cin>>n;\n    vector<int>a(n);\n    for(int i=0;i<n;i++){\n        cin>>a[i];\n    }\n    for(int i=0;i<n;i++){\n        for(int j=i+1;j<n;j++){\n            if(a[i]==a[j]){\n                count++;\n        }\n    }\n    cout<<count;\n    return 0;\n}",
   "difficulty": "",
   "language": "unknown",
   "platform": "HackerRank",
   "problemName": "Homework: LC1512 Number of Good Pairs",
-  "submissionDate": "2026-10-10T06:05:42.496Z",
+  "submissionDate": "2026-10-10T06:05:47.500Z",
   "submissionUrl": "https://www.hackerrank.com/contests/dsa-301-homework-hi-tech/challenges/homework-lc1512-number-of-good-pairs/problem?isFullScreen=true"
 }
