@@ -22,5 +22,6 @@ int low =0;
 int high = n-1;
 
 while(low<= high){
-    int mid = (low+)
+    int mid = (low+high)/2;
+    
 }
