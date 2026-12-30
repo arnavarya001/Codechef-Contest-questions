@@ -21,4 +21,5 @@ function memoize(fn) {
  * @return {Function}
  */
  * @param {Function} fn
-/**
+ * let callCount = 0;
+ * const memoizedFn = memoize(function (a, b) {
