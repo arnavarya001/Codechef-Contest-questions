@@ -1,10 +1,10 @@
 {
-  "code": "/**\n * @param {number[]} nums\n * @param {Function} fn\n * @param {number} init\n * @return {number}\n */\nvar reduce = function(nums, fn, init) {\n    let result = init;\n    for (let i = 0; i < nums.length; i++) {\n        result = fn(result, nums[i]);\n    }\n    return result;\n};\n",
+  "code": "/**\n * @param {number[]} nums\n * @param {Function} fn\n * @param {number} init\n * @return {number}\n */\nvar reduce = function(nums, fn, init) {\n    let result = init;\n    for (let i = 0; i < nums.length; i++) {\n        result = fn(result, nums[i]);\n    }\n    return result;\n};",
   "difficulty": "Easy",
   "language": "javascript",
   "platform": "LeetCode",
   "problemName": "Array Reduce Transformation",
   "problemNumber": "2626",
-  "submissionDate": "2026-08-02T16:33:09.870Z",
-  "submissionUrl": "https://leetcode.com/problems/array-reduce-transformation/submissions/2091617925/?envType=study-plan-v2&envId=30-days-of-javascript"
+  "submissionDate": "2026-08-12T09:15:43.722Z",
+  "submissionUrl": "https://leetcode.com/problems/array-reduce-transformation/submissions/2103966384/"
 }
