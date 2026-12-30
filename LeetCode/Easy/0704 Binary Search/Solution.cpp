@@ -19,4 +19,4 @@ public:
 
 int n = nums.size();
 int low =0;
-int high = 
+int high = n-1;
