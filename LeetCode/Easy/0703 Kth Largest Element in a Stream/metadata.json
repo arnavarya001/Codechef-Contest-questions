@@ -1,0 +1,10 @@
+{
+  "code": "class KthLargest {\npublic:\npriority_queue<int,vector<int>,greater<int>>pq;\nint k;\n\n    KthLargest(int k, vector<int>& nums) {\n        this -> k = k;\n        for(int i =0;i<nums.size();i++){\n            pq.push(nums[i]);\n            if(pq.size()>k)pq.pop();    \n             }\n    }\n    \n    int add(int val) {\n        pq.push(val);\n        if(pq.size()>k)pq.pop();\n        return pq.top();\n    }\n};\n\n/**\n * Your KthLargest object will be instantiated and called as such:\n * KthLargest* obj = new KthLargest(k, nums);\n * int param_1 = obj->add(val);\n */",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Kth Largest Element in a Stream",
+  "problemNumber": "703",
+  "submissionDate": "2026-07-31T10:42:29.539Z",
+  "submissionUrl": "https://leetcode.com/problems/kth-largest-element-in-a-stream/submissions/2088693000/"
+}
