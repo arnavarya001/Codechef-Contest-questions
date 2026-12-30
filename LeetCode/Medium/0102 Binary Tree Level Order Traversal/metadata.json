@@ -1,10 +1,10 @@
 {
-  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<vector<int>> levelOrder(TreeNode* root) {\n        vector<vector<int>>ans;\n        if(root==NULL)return ans;\n        queue<TreeNode*>q;\n        q.push(root);\n        while(!q.empty()){\n            int s=q.size();\n            vector<int>v;\n            for(int i=0;i<s;i++){\n                TreeNode *node=q.front();\n                q.pop();\n                if(node->left!=NULL)q.push(node->left);\n                if(node->right!=NULL)q.push(node->right);\n                v.push_back(node->val);\n            }\n            ans.push_back(v);\n        }\n        return ans;\n    }\n};",
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    vector<vector<int>> levelOrder(TreeNode* root) {\n        vector<vector<int>> res;\n\n        if(!root) return res;\n        queue<TreeNode*> q;\n        q.push(root);\n\n        while(!q.empty()){\n            int sz = q.size();\n            vector<int> level;\n\n            for(int i=0;i<sz;i++) {\n                TreeNode* n =q.front();\n                q.pop();\n\n                level.push_back(n->val);\n\n                if(n->left) q.push(n->left);\n                if(n->right) q.push(n->right);\n            }\n\n            res.push_back(level);\n        }\n\n        return res; \n    }\n};",
   "difficulty": "Medium",
   "language": "c++",
   "platform": "LeetCode",
   "problemName": "Binary Tree Level Order Traversal",
   "problemNumber": "102",
-  "submissionDate": "2026-08-21T09:17:45.517Z",
-  "submissionUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/submissions/2114878064/"
+  "submissionDate": "2026-09-02T08:49:00.478Z",
+  "submissionUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/submissions/2128216049/"
 }
