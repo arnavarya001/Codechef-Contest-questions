@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    int minDepth(TreeNode* root) {\n        if(root== NULL)\n            return 0;\n        queue<TreeNode*> q;\n        q.push(root);\n        int depth = 1;\n\n        while(!q.empty()){\n            int size =q.size();\n\n            for(int i=0;i<size;i++){\n                TreeNode* node= q.front();\n                q.pop();\n                if(node->left == NULL & node->right == NULL) return depth;\n                if(node->left)q.push(node->left);\n                if(node->right) q.push(node->right);\n            }\n\n            depth++;\n        }\n        return depth;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Minimum Depth of Binary Tree",
+  "problemNumber": "111",
+  "submissionDate": "2026-09-03T09:59:53.900Z",
+  "submissionUrl": "https://leetcode.com/problems/minimum-depth-of-binary-tree/"
+}
