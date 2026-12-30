@@ -1,0 +1,9 @@
+{
+  "code": "#include <iostream>\n#include <cstdio>\nusing namespace std;\n\nint main() {\n    printf(\"Hello, World!\");\n    return 0;\n}",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Say \"Hello, World!\" With C++",
+  "submissionDate": "2026-08-31T08:03:15.198Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/cpp-hello-world/problem?isFullScreen=true"
+}
