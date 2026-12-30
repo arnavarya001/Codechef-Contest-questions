@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode(int x) : val(x), left(NULL), right(NULL) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* ans = NULL;\n    string postorder(TreeNode* root, TreeNode* p, TreeNode* q){\n        string a = \"NN\";\n        if(root == NULL)return a;\n        string l = postorder(root -> left,p,q);\n        string r = postorder(root -> right,p,q);\n        if(l[0] == 'Y' || r[0] == 'Y' || root== p)a[0] = 'Y';\n        if(l[1] == 'Y' || r[1] == 'Y' || root== q)a[1] = 'Y';\n        if(a == \"YY\" && ans == NULL) ans = root;\n        return a;\n    }\n    TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {\n        postorder(root,p,q);\n        return ans;\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Lowest Common Ancestor of a Binary Tree",
+  "problemNumber": "236",
+  "submissionDate": "2026-09-17T10:22:21.887Z",
+  "submissionUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+}
