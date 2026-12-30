@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool isUnivalTree(TreeNode* root) {\n       \n        if(root== NULL)return true;\n        queue<TreeNode*> q;\n        q.push(root);\n      \n\n        while(!q.empty()){\n\n                TreeNode* node= q.front();\n                q.pop();\n               if(node-> val != root->val)return false;\n                if(node->left)q.push(node->left);\n                if(node->right) q.push(node->right);\n            }\n\n            \n        \n            return true;\n    }\n};\n    ",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Univalued Binary Tree",
+  "problemNumber": "965",
+  "submissionDate": "2026-09-03T10:23:19.475Z",
+  "submissionUrl": "https://leetcode.com/problems/univalued-binary-tree/"
+}
