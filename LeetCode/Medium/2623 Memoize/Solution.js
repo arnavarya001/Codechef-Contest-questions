@@ -18,8 +18,8 @@
     let cache = {};
 
 function memoize(fn) {
- * @return {Function}
  */
- * @param {Function} fn
  * let callCount = 0;
  * const memoizedFn = memoize(function (a, b) {
+ *   callCount += 1;
+ *   return a + b;
