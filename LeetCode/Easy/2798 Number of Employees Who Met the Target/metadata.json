@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int numberOfEmployeesWhoMetTarget(vector<int>& hours, int target) {\n        int n = hours.size();\n        int count = 0;\n        for(int i=0;i<n;i++){\n            if(target <= hours[i]){\n                count++;\n            }\n        }\n        return count;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Number of Employees Who Met the Target",
+  "problemNumber": "2798",
+  "submissionDate": "2026-09-01T18:53:16.407Z",
+  "submissionUrl": "https://leetcode.com/problems/number-of-employees-who-met-the-target/submissions/2127663251/"
+}
