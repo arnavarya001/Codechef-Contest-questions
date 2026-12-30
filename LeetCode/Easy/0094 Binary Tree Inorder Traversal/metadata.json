@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\n\nprivate: \n\n\nvoid inorder(TreeNode* root,vector<int>& out){\n    if(root == nullptr) return;\n\n        inorder(root->left,out);\n        out.push_back(root-> val);\n        inorder(root->right,out);\n\n\n    \n}\npublic:\n    vector<int> inorderTraversal(TreeNode* root) {\n    vector<int> out;\n\n        inorder(root,out);\n        return out;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Binary Tree Inorder Traversal",
+  "problemNumber": "94",
+  "submissionDate": "2026-08-26T09:16:28.169Z",
+  "submissionUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/submissions/2120612801/"
+}
