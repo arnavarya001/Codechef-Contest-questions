@@ -1,0 +1,9 @@
+{
+  "code": "#include <cmath>\n#include <cstdio>\n#include <vector>\n#include <iostream>\n#include <algorithm>\nusing namespace std;\n\n\nint main() {\n    int n;\n    cin>>n;\n    \n    vector<int> v(n);\n    \n    for(int i=0;i<n;i++){\n        cin>>v[i];\n    }\n    for(int i=0;i<n;i++){\n        cout<<v[i]<<endl;\n    }\n    return 0;\n}\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Homework: Print Vector Elements",
+  "submissionDate": "2026-09-16T05:14:45.690Z",
+  "submissionUrl": "https://www.hackerrank.com/contests/dsa-301-homework-hi-tech/challenges/homework-print-vector-elements/problem?isFullScreen=true"
+}
