@@ -1,10 +1,10 @@
 {
-  "code": "/**\n * @param {Function} fn\n * @param {Array} args\n * @param {number} t\n * @return {Function}\n */\nvar cancellable = function(fn, args, t) {\n};\n\n/**\n *  const result = [];\n *\n *  const fn = (x) => x * 5;\n *  const args = [2], t = 20, cancelTimeMs = 50;\n *\n *  const start = performance.now();\n *\n *  const log = (...argsArr) => {\n *      const diff = Math.floor(performance.now() - start);\n    const clearTimeMs = setTimeout(()=>{fn(...args)}, t)\n\n    return function cancleFn(){\n        clearTimeout(clearTimeMs) }\n *      result.push({\"time\": diff, \"returned\": fn(...argsArr)});\n",
+  "code": "/**\n * @param {Function} fn\n * @param {Array} args\n * @param {number} t\n * @return {Function}\n */\nvar cancellable = function(fn, args, t) {\n    const clearTimeMs = setTimeout(()=>{fn(...args)}, t)\n\n    return function cancleFn(){\n        clearTimeout(clearTimeMs) }\n};\n\n/**\n *  const result = [];\n *\n *  const fn = (x) => x * 5;\n *  const args = [2], t = 20, cancelTimeMs = 50;\n *\n *  const start = performance.now();\n *\n *  const log = (...argsArr) => {\n *      const diff = Math.floor(performance.now() - start);\n *      result.push({\"time\": diff, \"returned\": fn(...argsArr)});\n *  }\n *       \n *  const cancel = cancellable(log, args, t);\n *\n *  const maxT = Math.max(t, cancelTimeMs);\n *           \n *  setTimeout(cancel, cancelTimeMs);\n *\n *  setTimeout(() => {\n *      console.log(result); // [{\"time\":20,\"returned\":10}]\n *  }, maxT + 15)\n */",
   "difficulty": "Easy",
   "language": "javascript",
   "platform": "LeetCode",
   "problemName": "Timeout Cancellation",
   "problemNumber": "2715",
-  "submissionDate": "2026-08-02T16:39:27.723Z",
-  "submissionUrl": "https://leetcode.com/problems/timeout-cancellation/submissions/2091626034/?envType=study-plan-v2&envId=30-days-of-javascript"
+  "submissionDate": "2026-08-07T04:04:24.821Z",
+  "submissionUrl": "https://leetcode.com/problems/timeout-cancellation/submissions/2097426894/"
 }
