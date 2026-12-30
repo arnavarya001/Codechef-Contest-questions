@@ -18,4 +18,5 @@ public:
 };
 
 int n = nums.size();
-int loq
+int low =0;
+in
