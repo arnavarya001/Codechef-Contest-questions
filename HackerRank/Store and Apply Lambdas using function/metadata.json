@@ -1,0 +1,9 @@
+{
+  "code": "#include <bits/stdc++.h>\nusing namespace std;\n\n\nint main() {\n    int n;\n    cin>> n;\n    \n    \n    auto add = [](int n) { \n        return 10 + n;  \n    };\n    auto multi = [](int n) { \n        return 2*n;    \n    };\n     auto sub = [](int n) { \n        return n-5;  \n        \n    };\n    \n   cout<<add(n)<<endl;\n   cout<<multi(n)<<endl;\n   cout<<sub(n)<<endl;\n   \n    \n    return 0;\n}\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Store and Apply Lambdas using function",
+  "submissionDate": "2026-09-16T05:50:03.837Z",
+  "submissionUrl": "https://www.hackerrank.com/contests/dsa-301-homework-hi-tech/challenges/store-and-apply-lambdas-using-function/problem?isFullScreen=true"
+}

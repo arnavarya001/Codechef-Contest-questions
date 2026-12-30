@@ -1,0 +1,27 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+
+int main() {
+    int n;
+    cin>> n;
+    
+    
+    auto add = [](int n) { 
+        return 10 + n;  
+    };
+    auto multi = [](int n) { 
+        return 2*n;    
+    };
+     auto sub = [](int n) { 
+        return n-5;  
+        
+    };
+    
+   cout<<add(n)<<endl;
+   cout<<multi(n)<<endl;
+   cout<<sub(n)<<endl;
+   
+    
+    return 0;
+}
