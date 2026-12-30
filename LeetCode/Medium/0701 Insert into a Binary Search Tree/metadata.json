@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n\tTreeNode* insertIntoBST(TreeNode *root, int val) {\n\t\tif(!root) {\n\t\t\tTreeNode *newNode = new TreeNode(val);\n\t\t\treturn newNode;\n\t\t}\n\t\tif(val < root->val) {\n\t\t\troot->left = insertIntoBST(root->left,val);\n\t\t}\n\t\telse{\n\t\t\troot->right = insertIntoBST(root->right,val);\n\t\t}\n\t\treturn root;\n\t}\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Insert into a Binary Search Tree",
+  "problemNumber": "701",
+  "submissionDate": "2026-10-08T08:21:37.283Z",
+  "submissionUrl": "https://leetcode.com/problems/insert-into-a-binary-search-tree/"
+}
