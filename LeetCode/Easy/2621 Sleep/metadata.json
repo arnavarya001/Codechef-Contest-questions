@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * @param {number} millis\n * @return {Promise}\n */\nasync function sleep(millis) {\n    return new Promise(resolve => setTimeout(resolve,millis));\n}\n\n/** \n * let t = Date.now()\n * sleep(100).then(() => console.log(Date.now() - t)) // 100\n\n */\n",
+  "difficulty": "Easy",
+  "language": "javascript",
+  "platform": "LeetCode",
+  "problemName": "Sleep",
+  "problemNumber": "2621",
+  "submissionDate": "2026-08-02T16:38:51.298Z",
+  "submissionUrl": "https://leetcode.com/problems/sleep/submissions/2091625277/?envType=study-plan-v2&envId=30-days-of-javascript"
+}
