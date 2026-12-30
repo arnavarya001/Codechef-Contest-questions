@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int countSegments(string s) {\n        int cnt = 0;\n        for (int i = 0; i < s.size(); i++) {\n            if (s[i] != ' ' && (i == 0 || s[i - 1] == ' ')) {\n                cnt++;\n            }\n        }\n        return cnt;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Number of Segments in a String",
+  "problemNumber": "434",
+  "submissionDate": "2026-09-01T18:50:25.295Z",
+  "submissionUrl": "https://leetcode.com/problems/number-of-segments-in-a-string/submissions/"
+}
