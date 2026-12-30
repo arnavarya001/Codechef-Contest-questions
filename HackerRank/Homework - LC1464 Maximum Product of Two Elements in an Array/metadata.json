@@ -1,0 +1,9 @@
+{
+  "code": "\n#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    vector<int> a(n);\n    for(int i=0;i<n;i++){\n         cin>>a[i];\n    }\n    sort(a.begin(),a.end(),greater<int>());\n    cout<<(a[0]-1)*(a[1]-1);\n    return 0;\n}\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Homework: LC1464 Maximum Product of Two Elements in an Array",
+  "submissionDate": "2026-10-10T05:56:32.387Z",
+  "submissionUrl": "https://www.hackerrank.com/contests/dsa-301-homework-hi-tech/challenges/homework-lc1464-maximum-product-of-two-elements-in-an-array/problem?isFullScreen=true"
+}
