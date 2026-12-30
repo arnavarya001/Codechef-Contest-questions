@@ -1,0 +1,9 @@
+{
+  "code": "#include <cmath>\n#include <cstdio>\n#include <vector>\n#include <iostream>\n#include <algorithm>\nusing namespace std;\n\n\nint main() {\n    int n;\n    cin>>n;\n    \n    vector<string> v(n);\n    for(int i=0;i<n;i++){\n        cin>>v[i];\n    }\n    sort(v.begin(),v.end(),greater<string> ());\n    for(string s:v){\n        cout<<s<<\" \";\n    }\n    return 0;\n}\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Homework: Sort Strings in Reverse Alphabetical Order",
+  "submissionDate": "2026-09-19T18:06:27.349Z",
+  "submissionUrl": "https://www.hackerrank.com/contests/dsa-301-homework-hi-tech/challenges/homework-sort-strings-in-reverse-alphabetical-order/problem?isFullScreen=true"
+}
