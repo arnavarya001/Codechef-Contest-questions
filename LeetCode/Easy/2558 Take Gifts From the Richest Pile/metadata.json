@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    long long pickGifts(vector<int>& gifts, int k) \n    {\n       long long ans = 0;\n       priority_queue<int>pq;\n       for(int i=0;i<gifts.size();i++)\n       {\n            pq.push(gifts[i]);\n       }\n       while(k>0)\n       {\n            int x = pq.top();\n            pq.pop();\n            pq.push(sqrt(x));\n            k--;\n       }\n       while(!pq.empty())\n       {\n            int x = pq.top();\n            pq.pop();\n            ans+=x;\n       }\n       return ans; \n    }\n//please upvote...\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Take Gifts From the Richest Pile",
+  "problemNumber": "2558",
+  "submissionDate": "2026-08-29T16:36:08.783Z",
+  "submissionUrl": "https://leetcode.com/problems/take-gifts-from-the-richest-pile/"
+}
