@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * @param {number} n\n * @return {Function} counter\n */\nvar createCounter = function(n) {\n    return function() {\n\n * counter() // 11\n * counter() // 12\n */\n * counter() // 10\n/** \n * const counter = createCounter(10)\n}\n        return n++;\n    }\n",
+  "difficulty": "Easy",
+  "language": "javascript",
+  "platform": "LeetCode",
+  "problemName": "Counter",
+  "problemNumber": "2620",
+  "submissionDate": "2026-08-02T16:20:41.063Z",
+  "submissionUrl": "https://leetcode.com/problems/counter/submissions/2091602091/?envType=study-plan-v2&envId=30-days-of-javascript"
+}
