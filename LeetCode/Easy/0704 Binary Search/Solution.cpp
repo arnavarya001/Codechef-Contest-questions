@@ -4,7 +4,6 @@ public:
         int n = nums.size();
         int low = 0;
         int high = n - 1;
-        
         while (low <= high) {
             int mid = (low + high) / 2; 
 			if (nums[mid] == target)
@@ -14,7 +13,6 @@ public:
             else
                 high = mid - 1;
         }
-        
         return -1;
     }
 };
